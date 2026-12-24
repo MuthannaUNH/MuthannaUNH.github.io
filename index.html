@@ -312,7 +312,7 @@ Journal articles listed
 
 
 <p class="pub-breakdown">18 verified journal articles in total. This list includes 17 journal articles, one master’s thesis and one conference presentation.</p>
-<div class="pub-controls"><label for="pub-search">Find a research work</label><input id="pub-search" type="search" placeholder="Search title, author, topic, or journal" autocomplete="off"><label for="pub-year-select">Year</label><select id="pub-year-select"><option value="">All years</option></select><span id="pub-results" role="status" aria-live="polite">19 listed works</span></div>
+<div class="pub-controls"><label for="pub-search">Find a research work</label><input id="pub-search" type="search" placeholder="Search title, author, topic, or journal" autocomplete="off"><label for="pub-year-select">Year (online or issue)</label><select id="pub-year-select"><option value="">All years</option></select><span id="pub-results" role="status" aria-live="polite">19 listed works</span></div>
 <div class="publication-list">
 
 <article class="publication">
@@ -628,7 +628,7 @@ A. B. M. Ali, M. F. Idan,
 
 <!-- 11 -->
 
-<article class="publication">
+<article class="publication" data-online-year="2025">
 
 <div class="pub-top">
 <span class="pub-year">2026</span>
@@ -644,7 +644,7 @@ M. H. Abdallah, A. B. M. Ali,
 <strong>M. K. Kareem</strong>, et al.
 </p>
 
-<div class="pub-journal">Surfaces and Interfaces · <a href="https://doi.org/10.1016/j.surfin.2025.108208" target="_blank" rel="noopener noreferrer">Article ↗</a>
+<div class="pub-journal">Surfaces and Interfaces · 80 (2026) · 108208 · Published online 30 Nov 2025 · <a href="https://doi.org/10.1016/j.surfin.2025.108208" target="_blank" rel="noopener noreferrer">Article ↗</a>
 </div>
 
 </article>
@@ -652,7 +652,7 @@ M. H. Abdallah, A. B. M. Ali,
 
 <!-- 12 -->
 
-<article class="publication">
+<article class="publication" data-online-year="2025">
 
 <div class="pub-top">
 <span class="pub-year">2026</span>
@@ -669,7 +669,7 @@ D. J. Jasim, N. S. S. Singh,
 S. Salahshour, & H. Naseri
 </p>
 
-<div class="pub-journal">International Journal of Refractory Metals and Hard Materials · 136 · 107612 · <a href="https://doi.org/10.1016/j.ijrmhm.2025.107612" target="_blank" rel="noopener noreferrer">Article ↗</a>
+<div class="pub-journal">International Journal of Refractory Metals and Hard Materials · 136 (2026) · 107612 · Published online 10 Dec 2025 · <a href="https://doi.org/10.1016/j.ijrmhm.2025.107612" target="_blank" rel="noopener noreferrer">Article ↗</a>
 </div>
 
 </article>
@@ -1763,8 +1763,9 @@ links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.setAt
 document.addEventListener('click',e=>{if(!more.contains(e.target))more.removeAttribute('open')});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){more.removeAttribute('open');nav.setAttribute('aria-expanded','false');links.classList.remove('is-open')}});
 const input=document.getElementById('pub-search'), year=document.getElementById('pub-year-select'), pubs=[...document.querySelectorAll('.publication-list .publication')], result=document.getElementById('pub-results');
-[...new Set(pubs.map(p=>p.querySelector('.pub-year').textContent.trim()))].sort().reverse().forEach(y=>{const op=document.createElement('option');op.value=y;op.textContent=y;year.append(op)});
-function filter(){const query=input.value.toLowerCase().trim();let count=0;pubs.forEach(p=>{const show=p.textContent.toLowerCase().replace(/\s+/g,' ').includes(query)&&(!year.value||p.querySelector('.pub-year').textContent.trim()===year.value);p.hidden=!show;if(show)count++});result.textContent=count?count+' of '+pubs.length+' listed works':'No matches — try another search or year.'}
+const publicationYears=p=>[...new Set([p.querySelector('.pub-year').textContent.trim(),p.dataset.onlineYear].filter(Boolean))];
+[...new Set(pubs.flatMap(publicationYears))].sort().reverse().forEach(y=>{const op=document.createElement('option');op.value=y;op.textContent=y;year.append(op)});
+function filter(){const query=input.value.toLowerCase().trim();let count=0;pubs.forEach(p=>{const show=p.textContent.toLowerCase().replace(/\s+/g,' ').includes(query)&&(!year.value||publicationYears(p).includes(year.value));p.hidden=!show;if(show)count++});result.textContent=count?count+' of '+pubs.length+' listed works':'No matches — try another search or year.'}
 input.addEventListener('input',filter);year.addEventListener('change',filter);
 })();
 </script>
