@@ -54,6 +54,19 @@ nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var
 @media(max-width:1050px){.nano-track{grid-template-columns:1fr;gap:18px}.nano-copy{max-width:840px}.nano-figures a{aspect-ratio:1.23}.hero-career{padding:23px}.career-steps li{grid-template-columns:95px 1fr;gap:10px}}
 @media(max-width:825px){.hero-career{max-width:650px}.hero-career h3{font-size:24px}.nano-section{margin-top:16px}.nano-figures a{aspect-ratio:1.2}}
 @media(max-width:560px){.hero-career{padding:20px}.career-steps li{grid-template-columns:92px 1fr;gap:9px}.career-steps strong{font-size:14px}.nano-track{padding:17px;gap:14px}.nano-figures{grid-template-columns:1fr}.nano-figures a{aspect-ratio:1.4}.nano-figures figcaption{font-size:12px}.nano-figures strong{font-size:13px}.nano-copy h4{font-size:21px}}
+
+.hero{padding-top:42px}
+.hero h1{font-size:clamp(30px,3.6vw,46px);line-height:1.13;letter-spacing:-1.5px;font-weight:720;margin-bottom:14px}
+.hero h2{font-size:clamp(23px,2.8vw,35px);line-height:1.22;margin-bottom:18px}
+.hero-kicker{margin-bottom:13px}
+.hero-text{margin-bottom:22px}
+.hero-band{margin-top:32px;padding:18px 0 23px}
+.hero-career{padding:23px 27px}
+.hero-career h3{margin-bottom:16px;font-size:23px}
+.career-steps li{padding:11px 0}
+#about{padding:58px 0}
+@media(max-width:825px){.hero{padding-top:35px}.hero h1{font-size:40px;letter-spacing:-1.2px}.hero-career{padding:20px 23px}.hero-band{margin-top:25px}#about{padding:45px 0}}
+@media(max-width:560px){.hero{padding-top:29px}.hero h1{font-size:clamp(30px,8.1vw,37px);letter-spacing:-.9px}.hero h2{font-size:25px}.hero-career{padding:18px}.hero-career h3{font-size:21px}.hero-band{margin-top:22px}#about{padding:38px 0}}
 </style>
 </head>
 
@@ -69,9 +82,9 @@ NAVIGATION
 <a class="brand" href="#home"><span class="brand-name">Muthanna K. Kareem</span><span class="brand-field">Computational Mechanics &amp; Materials</span></a>
 <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" type="button">Menu <span aria-hidden="true">☰</span></button>
 <ul class="nav-links" id="main-nav">
+<li><a href="#about">About</a></li>
 <li><a href="#research">Research</a></li>
 <li><a href="#publications">Publications</a></li>
-<li><a href="#about">About</a></li>
 <li><a href="#experience">Experience</a></li>
 <li><details class="nav-more"><summary>Credentials</summary><ul><li><a href="#education">Education</a></li><li><a href="#skills">Technical skills</a></li><li><a href="#awards">Awards &amp; fellowships</a></li><li><a href="#certifications">Certifications</a></li><li><a href="#conferences">Conferences</a></li><li><a href="#coursework">Coursework</a></li></ul></details></li>
 <li><a href="#contact">Contact</a></li>
@@ -90,7 +103,7 @@ HOME
 <div class="hero-grid">
 <div class="hero-intro">
 <p class="hero-kicker">Ph.D. Researcher · University of New Hampshire</p>
-<h1>Muthanna K.<br>Kareem</h1>
+<h1>Muthanna K. Kareem</h1>
 <h2>Computational mechanics &amp;<br class="desktop-break"> materials engineering</h2>
 <p class="hero-text">I combine engineering experience since 2008 with experimental characterization and predictive computational models linking material microstructure to mechanical performance — from atoms to engineering-scale behavior.</p>
 <div class="buttons hero-actions">
@@ -126,58 +139,6 @@ ABOUT
 
 
 
-
-<!-- ======================================================
-RESEARCH
-====================================================== -->
-
-<section id="research">
-<div class="container">
-<header class="section-header"><div class="section-label">Research portfolio</div><h2 class="section-title">From atoms to engineering response.</h2><p class="section-description">Selected projects illustrate my work across computational mechanics, microstructure-sensitive materials modeling and data-driven materials discovery.</p></header>
-<div class="research-lead">
-<div class="research-lead-copy">
-<span class="project-status ongoing">Ongoing research</span>
-<h3>Crystal plasticity &amp; grain-scale deformation</h3>
-<p>Investigating how crystallographic orientations, slip, dislocation mechanisms and grain boundaries influence localized plasticity and mechanical response. My research combines finite element modeling, microstructural reconstruction and nanoindentation to link grain-scale physics with continuum properties.</p>
-<div class="method-tags"><span>CPFEM</span><span>Abaqus / UMAT</span><span>EBSD</span><span>Constitutive modeling</span></div>
-<div class="research-related"><strong>Related published work</strong><a href="https://doi.org/10.1007/s11661-026-08347-0" target="_blank" rel="noopener noreferrer">Deformation of quenched and tempered low-carbon steel: Part I — Quasi-static behavior ↗</a></div>
-</div>
-<figure class="lead-figure"><a href="research-assets/polycrystal-rve.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full representative volume element and pole figures"><img loading="lazy" src="research-assets/polycrystal-rve.jpg" alt="Finite element representative volume elements, polycrystalline grains and crystallographic pole figures"></a><figcaption>Polycrystalline RVE and crystallographic texture · Ongoing research</figcaption></figure>
-</div>
-<section class="nano-section" id="nanoindentation" aria-labelledby="nano-title">
-<header><h3 id="nano-title">Nanoindentation: experiments, modeling &amp; simulations</h3><p>Connecting instrumented mechanical testing with computational prediction of local material response, from polymer thin films to crystalline metals.</p></header>
-<article class="nano-track">
-<div class="nano-copy"><span class="project-status published">Master’s research · Rutgers · 2018</span>
-<h4>Experimental nanoindentation</h4>
-<p>Characterized the mechanical properties of oligomeric silsesquioxane polymer coatings on silicon using Hysitron TI-750 Ubi nanoindentation with a Berkovich tip. Evaluated the effects of thermal treatment through surface scanning, load–displacement measurements, hardness and Young’s modulus.</p>
-<div class="method-tags"><span>Thin films</span><span>Berkovich indentation</span><span>Hardness &amp; elastic modulus</span></div>
-<div class="project-credit">Source: M. K. Kareem, M.S. thesis, Rutgers University (2018). Selected original figures.</div></div>
-<div class="nano-figures"><figure><a href="research-assets/nano-specimen-preparation.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full figure: Specimen preparation"><img loading="lazy" src="research-assets/nano-specimen-preparation.jpg" alt="Four coated silicon specimens mounted on metal SEM pucks"><span class="image-affordance" aria-hidden="true">↗</span></a><figcaption><strong>Specimen preparation</strong>Polymer-coated silicon wafers mounted for testing. Thesis · Fig. 3.4</figcaption></figure>
-<figure><a href="research-assets/nano-surface-topography.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full figure: Surface topography"><img loading="lazy" src="research-assets/nano-surface-topography.jpg" alt="Surface topography maps before and after nanoindentation for samples heated at 145 and 175 degrees Celsius"><span class="image-affordance" aria-hidden="true">↗</span></a><figcaption><strong>Surface topography</strong>Before and after indentation at two heat-treatment temperatures. Thesis · Fig. 4.2 (excerpt)</figcaption></figure>
-<figure><a href="research-assets/nano-force-displacement.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full figure: Force–displacement response"><img loading="lazy" src="research-assets/nano-force-displacement.jpg" alt="Experimental nanoindentation force versus displacement load-unload curves for a polymer film"><span class="image-affordance" aria-hidden="true">↗</span></a><figcaption><strong>Force–displacement response</strong>Measured loading and unloading curves. Thesis · Fig. 4.3</figcaption></figure></div>
-</article>
-<article class="nano-track">
-<div class="nano-copy"><span class="project-status ongoing">Ongoing doctoral research · UNH</span>
-<h4>Modeling &amp; simulations</h4>
-<p>Developing crystal plasticity finite element models and integrating nanoindentation measurements to calibrate constitutive parameters and investigate grain-scale anisotropy and localized deformation in metallic materials.</p>
-<div class="method-tags"><span>CPFEM</span><span>Abaqus / UMAT</span><span>Stress &amp; plastic strain</span></div>
-<div class="project-credit">Selected author-provided figures from ongoing research.</div></div>
-<div class="nano-figures"><figure><a href="research-assets/indentation-fea.webp" target="_blank" rel="noopener noreferrer" aria-label="View full figure: Spherical indentation model"><img loading="lazy" src="research-assets/indentation-fea.webp" alt="Three-dimensional refined finite element mesh beneath a spherical indenter"><span class="image-affordance" aria-hidden="true">↗</span></a><figcaption><strong>Spherical indentation model</strong>Locally refined finite element mesh and indenter.</figcaption></figure>
-<figure><a href="research-assets/nano-von-mises.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full figure: Von Mises stress"><img loading="lazy" src="research-assets/nano-von-mises.jpg" alt="Von Mises stress contour maps under the indenter for five different grains"><span class="image-affordance" aria-hidden="true">↗</span></a><figcaption><strong>Von Mises stress</strong>Stress distributions beneath the indenter across five grains.</figcaption></figure>
-<figure><a href="research-assets/grain-plastic-strain.webp" target="_blank" rel="noopener noreferrer" aria-label="View full figure: Equivalent plastic strain"><img loading="lazy" src="research-assets/grain-plastic-strain.webp" alt="Equivalent plastic strain contour maps beneath the indenter for five grains"><span class="image-affordance" aria-hidden="true">↗</span></a><figcaption><strong>Equivalent plastic strain</strong>Orientation-dependent plastic deformation across five grains.</figcaption></figure></div>
-</article>
-<p class="nano-footnote">Click any figure to view it in full. Thesis figures and ongoing research illustrations are credited separately.</p>
-</section>
-<div class="research-focus">
-<div><span class="project-status ongoing">Ongoing research</span><h3>Image-based finite element modeling &amp; homogenization</h3><p>Developing automated μCT-to-FEA workflows, 3D segmentation, mesh generation and representative volume elements to estimate effective properties, investigate porosity and understand material performance.</p><div class="method-tags"><span>μCT → FEA</span><span>RVE</span><span>Homogenization</span><span>Scientific computing</span></div></div>
-<div><span class="project-status ongoing">Ongoing research</span><h3>Fatigue, damage &amp; nonlinear mechanics</h3><p>Exploring how microstructure and defects affect local stress, plastic strain and cyclic mechanical behavior in engineering materials.</p><div class="method-tags"><span>Finite element analysis</span><span>Plasticity</span><span>Cyclic loading</span></div></div>
-</div>
-<div class="portfolio-heading"><h3>Selected research visuals</h3><p>Click a figure to view it in full.</p></div>
-<div class="project-grid">
-<article class="project-card"><figure><a class="project-image" href="research-assets/tbc-charge-density.webp" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="research-assets/tbc-charge-density.webp" alt="Charge-density difference surrounding a magnesium ion adsorbed on tetragonal boron carbide"><span class="image-affordance" aria-hidden="true">↗</span></a></figure><div class="project-body"><span class="project-status published">Published research</span><h3>Atomistic design of functional materials</h3><p>First-principles investigations of two-dimensional materials, electronic structure, stability and ion–material interactions.</p><div class="method-tags"><span>DFT</span><span>2D materials</span><span>Energy storage</span></div><div class="project-credit">Abuhassan et al., Journal of Molecular Modeling (2026), Fig. 4 · <a href="https://doi.org/10.1007/s00894-026-06832-2" target="_blank" rel="noopener noreferrer">Source article ↗</a></div></div></article><article class="project-card"><figure><a class="project-image" href="research-assets/fgm-bifurcation.webp" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="research-assets/fgm-bifurcation.webp" alt="Bifurcation diagram showing periodic and irregular regimes as the volume fraction index varies"><span class="image-affordance" aria-hidden="true">↗</span></a></figure><div class="project-body"><span class="project-status published">Published research</span><h3>Nonlinear dynamics &amp; structural stability</h3><p>Modeling transitions between periodic and irregular dynamic response in functionally graded micro-pipes conveying fluid.</p><div class="method-tags"><span>Nonlinear dynamics</span><span>FGM</span><span>Stability</span></div><div class="project-credit">Alfryyan et al., Scientific Reports (2026), Fig. 2 · <a href="https://doi.org/10.1038/s41598-026-67181-x" target="_blank" rel="noopener noreferrer">Source article ↗</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-ND 4.0</a></div></div></article><article class="project-card"><figure><a class="project-image" href="research-assets/ann-viscosity.webp" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="research-assets/ann-viscosity.webp" alt="Three-dimensional error surface for artificial neural network predictions of viscosity"><span class="image-affordance" aria-hidden="true">↗</span></a></figure><div class="project-body"><span class="project-status published">Published research</span><h3>Machine learning for materials properties</h3><p>Predictive modeling and error analysis of nanofluid viscosity as a function of temperature and volume fraction.</p><div class="method-tags"><span>ANN</span><span>Predictive modeling</span><span>Data analysis</span></div><div class="project-credit">Ali et al., Scientific Reports (2026), Fig. 22 · <a href="https://doi.org/10.1038/s41598-026-54075-1" target="_blank" rel="noopener noreferrer">Source article ↗</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></div></div></article><article class="project-card"><figure><a class="project-image" href="research-assets/pareto-optimization.jpg" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="research-assets/pareto-optimization.jpg" alt="Pareto front and reflection-loss curves across material configurations"><span class="image-affordance" aria-hidden="true">↗</span></a></figure><div class="project-body"><span class="project-status published">Published research</span><h3>Multifunctional materials optimization</h3><p>Multi-objective analysis of thickness, reflection loss and bandwidth in engineered electromagnetic-absorbing materials.</p><div class="method-tags"><span>Pareto optimization</span><span>Materials design</span><span>Multifunctional materials</span></div><div class="project-credit">Yang et al., Chinese Journal of Physics (2026), Fig. 6 · <a href="https://doi.org/10.1016/j.cjph.2026.06.020" target="_blank" rel="noopener noreferrer">Source article ↗</a></div></div></article><article class="project-card"><figure><a class="project-image" href="research-assets/materials-microscopy.webp" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="research-assets/materials-microscopy.webp" alt="FESEM, TEM, HRTEM and elemental maps of nickel titanate and zinc vanadate composites"><span class="image-affordance" aria-hidden="true">↗</span></a></figure><div class="project-body"><span class="project-status published">Published research</span><h3>Advanced materials characterization</h3><p>Microstructural characterization of composite materials, linking morphology and elemental distribution to functional performance.</p><div class="method-tags"><span>SEM / TEM</span><span>Nanomaterials</span><span>Structure–property relationships</span></div><div class="project-credit">Abdallah et al., Surfaces and Interfaces (2026), Fig. 4 · <a href="https://doi.org/10.1016/j.surfin.2025.108208" target="_blank" rel="noopener noreferrer">Source article ↗</a></div></div></article></div>
-<p class="figure-note">Published and thesis figures are attributed to their original sources. Ongoing research figures are author-provided illustrations and are not listed as publications. Original manuscripts and research files are not hosted here.</p>
-</div>
-</section>
 
 <section id="about">
 
@@ -258,6 +219,61 @@ multifunctional materials, and energy-related systems.
 </div>
 
 </section>
+
+
+<!-- ======================================================
+RESEARCH
+====================================================== -->
+
+<section id="research">
+<div class="container">
+<header class="section-header"><div class="section-label">Research portfolio</div><h2 class="section-title">From atoms to engineering response.</h2><p class="section-description">Selected projects illustrate my work across computational mechanics, microstructure-sensitive materials modeling and data-driven materials discovery.</p></header>
+<div class="research-lead">
+<div class="research-lead-copy">
+<span class="project-status ongoing">Ongoing research</span>
+<h3>Crystal plasticity &amp; grain-scale deformation</h3>
+<p>Investigating how crystallographic orientations, slip, dislocation mechanisms and grain boundaries influence localized plasticity and mechanical response. My research combines finite element modeling, microstructural reconstruction and nanoindentation to link grain-scale physics with continuum properties.</p>
+<div class="method-tags"><span>CPFEM</span><span>Abaqus / UMAT</span><span>EBSD</span><span>Constitutive modeling</span></div>
+<div class="research-related"><strong>Related published work</strong><a href="https://doi.org/10.1007/s11661-026-08347-0" target="_blank" rel="noopener noreferrer">Deformation of quenched and tempered low-carbon steel: Part I — Quasi-static behavior ↗</a></div>
+</div>
+<figure class="lead-figure"><a href="research-assets/polycrystal-rve.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full representative volume element and pole figures"><img loading="lazy" src="research-assets/polycrystal-rve.jpg" alt="Finite element representative volume elements, polycrystalline grains and crystallographic pole figures"></a><figcaption>Polycrystalline RVE and crystallographic texture · Ongoing research</figcaption></figure>
+</div>
+<section class="nano-section" id="nanoindentation" aria-labelledby="nano-title">
+<header><h3 id="nano-title">Nanoindentation: experiments, modeling &amp; simulations</h3><p>Connecting instrumented mechanical testing with computational prediction of local material response, from polymer thin films to crystalline metals.</p></header>
+<article class="nano-track">
+<div class="nano-copy"><span class="project-status published">Master’s research · Rutgers · 2018</span>
+<h4>Experimental nanoindentation</h4>
+<p>Characterized the mechanical properties of oligomeric silsesquioxane polymer coatings on silicon using Hysitron TI-750 Ubi nanoindentation with a Berkovich tip. Evaluated the effects of thermal treatment through surface scanning, load–displacement measurements, hardness and Young’s modulus.</p>
+<div class="method-tags"><span>Thin films</span><span>Berkovich indentation</span><span>Hardness &amp; elastic modulus</span></div>
+<div class="project-credit">Source: M. K. Kareem, M.S. thesis, Rutgers University (2018). Selected original figures.</div></div>
+<div class="nano-figures"><figure><a href="research-assets/nano-specimen-preparation.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full figure: Specimen preparation"><img loading="lazy" src="research-assets/nano-specimen-preparation.jpg" alt="Four coated silicon specimens mounted on metal SEM pucks"><span class="image-affordance" aria-hidden="true">↗</span></a><figcaption><strong>Specimen preparation</strong>Polymer-coated silicon wafers mounted for testing. Thesis · Fig. 3.4</figcaption></figure>
+<figure><a href="research-assets/nano-surface-topography.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full figure: Surface topography"><img loading="lazy" src="research-assets/nano-surface-topography.jpg" alt="Surface topography maps before and after nanoindentation for samples heated at 145 and 175 degrees Celsius"><span class="image-affordance" aria-hidden="true">↗</span></a><figcaption><strong>Surface topography</strong>Before and after indentation at two heat-treatment temperatures. Thesis · Fig. 4.2 (excerpt)</figcaption></figure>
+<figure><a href="research-assets/nano-force-displacement.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full figure: Force–displacement response"><img loading="lazy" src="research-assets/nano-force-displacement.jpg" alt="Experimental nanoindentation force versus displacement load-unload curves for a polymer film"><span class="image-affordance" aria-hidden="true">↗</span></a><figcaption><strong>Force–displacement response</strong>Measured loading and unloading curves. Thesis · Fig. 4.3</figcaption></figure></div>
+</article>
+<article class="nano-track">
+<div class="nano-copy"><span class="project-status ongoing">Ongoing doctoral research · UNH</span>
+<h4>Modeling &amp; simulations</h4>
+<p>Developing crystal plasticity finite element models and integrating nanoindentation measurements to calibrate constitutive parameters and investigate grain-scale anisotropy and localized deformation in metallic materials.</p>
+<div class="method-tags"><span>CPFEM</span><span>Abaqus / UMAT</span><span>Stress &amp; plastic strain</span></div>
+<div class="project-credit">Selected author-provided figures from ongoing research.</div></div>
+<div class="nano-figures"><figure><a href="research-assets/indentation-fea.webp" target="_blank" rel="noopener noreferrer" aria-label="View full figure: Spherical indentation model"><img loading="lazy" src="research-assets/indentation-fea.webp" alt="Three-dimensional refined finite element mesh beneath a spherical indenter"><span class="image-affordance" aria-hidden="true">↗</span></a><figcaption><strong>Spherical indentation model</strong>Locally refined finite element mesh and indenter.</figcaption></figure>
+<figure><a href="research-assets/nano-von-mises.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full figure: Von Mises stress"><img loading="lazy" src="research-assets/nano-von-mises.jpg" alt="Von Mises stress contour maps under the indenter for five different grains"><span class="image-affordance" aria-hidden="true">↗</span></a><figcaption><strong>Von Mises stress</strong>Stress distributions beneath the indenter across five grains.</figcaption></figure>
+<figure><a href="research-assets/grain-plastic-strain.webp" target="_blank" rel="noopener noreferrer" aria-label="View full figure: Equivalent plastic strain"><img loading="lazy" src="research-assets/grain-plastic-strain.webp" alt="Equivalent plastic strain contour maps beneath the indenter for five grains"><span class="image-affordance" aria-hidden="true">↗</span></a><figcaption><strong>Equivalent plastic strain</strong>Orientation-dependent plastic deformation across five grains.</figcaption></figure></div>
+</article>
+<p class="nano-footnote">Click any figure to view it in full. Thesis figures and ongoing research illustrations are credited separately.</p>
+</section>
+<div class="research-focus">
+<div><span class="project-status ongoing">Ongoing research</span><h3>Image-based finite element modeling &amp; homogenization</h3><p>Developing automated μCT-to-FEA workflows, 3D segmentation, mesh generation and representative volume elements to estimate effective properties, investigate porosity and understand material performance.</p><div class="method-tags"><span>μCT → FEA</span><span>RVE</span><span>Homogenization</span><span>Scientific computing</span></div></div>
+<div><span class="project-status ongoing">Ongoing research</span><h3>Fatigue, damage &amp; nonlinear mechanics</h3><p>Exploring how microstructure and defects affect local stress, plastic strain and cyclic mechanical behavior in engineering materials.</p><div class="method-tags"><span>Finite element analysis</span><span>Plasticity</span><span>Cyclic loading</span></div></div>
+</div>
+<div class="portfolio-heading"><h3>Selected research visuals</h3><p>Click a figure to view it in full.</p></div>
+<div class="project-grid">
+<article class="project-card"><figure><a class="project-image" href="research-assets/tbc-charge-density.webp" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="research-assets/tbc-charge-density.webp" alt="Charge-density difference surrounding a magnesium ion adsorbed on tetragonal boron carbide"><span class="image-affordance" aria-hidden="true">↗</span></a></figure><div class="project-body"><span class="project-status published">Published research</span><h3>Atomistic design of functional materials</h3><p>First-principles investigations of two-dimensional materials, electronic structure, stability and ion–material interactions.</p><div class="method-tags"><span>DFT</span><span>2D materials</span><span>Energy storage</span></div><div class="project-credit">Abuhassan et al., Journal of Molecular Modeling (2026), Fig. 4 · <a href="https://doi.org/10.1007/s00894-026-06832-2" target="_blank" rel="noopener noreferrer">Source article ↗</a></div></div></article><article class="project-card"><figure><a class="project-image" href="research-assets/fgm-bifurcation.webp" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="research-assets/fgm-bifurcation.webp" alt="Bifurcation diagram showing periodic and irregular regimes as the volume fraction index varies"><span class="image-affordance" aria-hidden="true">↗</span></a></figure><div class="project-body"><span class="project-status published">Published research</span><h3>Nonlinear dynamics &amp; structural stability</h3><p>Modeling transitions between periodic and irregular dynamic response in functionally graded micro-pipes conveying fluid.</p><div class="method-tags"><span>Nonlinear dynamics</span><span>FGM</span><span>Stability</span></div><div class="project-credit">Alfryyan et al., Scientific Reports (2026), Fig. 2 · <a href="https://doi.org/10.1038/s41598-026-67181-x" target="_blank" rel="noopener noreferrer">Source article ↗</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-ND 4.0</a></div></div></article><article class="project-card"><figure><a class="project-image" href="research-assets/ann-viscosity.webp" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="research-assets/ann-viscosity.webp" alt="Three-dimensional error surface for artificial neural network predictions of viscosity"><span class="image-affordance" aria-hidden="true">↗</span></a></figure><div class="project-body"><span class="project-status published">Published research</span><h3>Machine learning for materials properties</h3><p>Predictive modeling and error analysis of nanofluid viscosity as a function of temperature and volume fraction.</p><div class="method-tags"><span>ANN</span><span>Predictive modeling</span><span>Data analysis</span></div><div class="project-credit">Ali et al., Scientific Reports (2026), Fig. 22 · <a href="https://doi.org/10.1038/s41598-026-54075-1" target="_blank" rel="noopener noreferrer">Source article ↗</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></div></div></article><article class="project-card"><figure><a class="project-image" href="research-assets/pareto-optimization.jpg" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="research-assets/pareto-optimization.jpg" alt="Pareto front and reflection-loss curves across material configurations"><span class="image-affordance" aria-hidden="true">↗</span></a></figure><div class="project-body"><span class="project-status published">Published research</span><h3>Multifunctional materials optimization</h3><p>Multi-objective analysis of thickness, reflection loss and bandwidth in engineered electromagnetic-absorbing materials.</p><div class="method-tags"><span>Pareto optimization</span><span>Materials design</span><span>Multifunctional materials</span></div><div class="project-credit">Yang et al., Chinese Journal of Physics (2026), Fig. 6 · <a href="https://doi.org/10.1016/j.cjph.2026.06.020" target="_blank" rel="noopener noreferrer">Source article ↗</a></div></div></article><article class="project-card"><figure><a class="project-image" href="research-assets/materials-microscopy.webp" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="research-assets/materials-microscopy.webp" alt="FESEM, TEM, HRTEM and elemental maps of nickel titanate and zinc vanadate composites"><span class="image-affordance" aria-hidden="true">↗</span></a></figure><div class="project-body"><span class="project-status published">Published research</span><h3>Advanced materials characterization</h3><p>Microstructural characterization of composite materials, linking morphology and elemental distribution to functional performance.</p><div class="method-tags"><span>SEM / TEM</span><span>Nanomaterials</span><span>Structure–property relationships</span></div><div class="project-credit">Abdallah et al., Surfaces and Interfaces (2026), Fig. 4 · <a href="https://doi.org/10.1016/j.surfin.2025.108208" target="_blank" rel="noopener noreferrer">Source article ↗</a></div></div></article></div>
+<p class="figure-note">Published and thesis figures are attributed to their original sources. Ongoing research figures are author-provided illustrations and are not listed as publications. Original manuscripts and research files are not hosted here.</p>
+</div>
+</section>
+
+
 
 
 <!-- ======================================================
