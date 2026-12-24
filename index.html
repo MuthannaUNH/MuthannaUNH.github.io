@@ -124,7 +124,7 @@ HOME
 </aside>
 </div>
 <div class="hero-band">
-<div><strong>18</strong><span>Verified journal articles</span></div>
+<div><strong>19</strong><span>Publications incl. thesis</span></div>
 <div><strong>Since 2008</strong><span>Engineering &amp; research career</span></div>
 <div><strong>UNH</strong><span>Mechanical Engineering · Ph.D.</span></div>
 <div><strong>Multiscale</strong><span>Materials · Mechanics · Computation</span></div>
@@ -300,10 +300,10 @@ Publications & Research Works
 
 <div class="publication-number">
 
-<strong>17</strong>
+<strong>19</strong>
 
 <span>
-Journal articles listed
+Publications incl. thesis
 </span>
 
 </div>
@@ -311,9 +311,21 @@ Journal articles listed
 </div>
 
 
-<p class="pub-breakdown">18 verified journal articles in total. This list includes 17 journal articles, one master’s thesis and one conference presentation.</p>
-<div class="pub-controls"><label for="pub-search">Find a research work</label><input id="pub-search" type="search" placeholder="Search title, author, topic, or journal" autocomplete="off"><label for="pub-year-select">Year (online or issue)</label><select id="pub-year-select"><option value="">All years</option></select><span id="pub-results" role="status" aria-live="polite">19 listed works</span></div>
+<p class="pub-breakdown">18 published journal articles and one master’s thesis. <a href="#conferences">Conference presentations</a> are listed separately.</p>
+<div class="pub-controls"><label for="pub-search">Find a research work</label><input id="pub-search" type="search" placeholder="Search title, author, topic, or journal" autocomplete="off"><label for="pub-year-select">Year (online or issue)</label><select id="pub-year-select"><option value="">All years</option></select><span id="pub-results" role="status" aria-live="polite">19 listed publications</span></div>
 <div class="publication-list">
+
+<article class="publication">
+<div class="pub-top">
+<span class="pub-year">2026</span>
+<span class="pub-topic">Computational Materials</span>
+</div>
+<h3><a href="https://doi.org/10.1007/s11696-026-05975-z" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;">First-principles insights into K₂TlAlQ₆ (Q = F, I) halide double perovskites for optoelectronic and thermoelectric energy applications</a></h3>
+<p>S. Ullah, F. Muhammad, J. Iqbal, N. Rahman, <strong>M. K. Kareem</strong>, M. Uzair, &amp; W. Alam</p>
+<div class="pub-journal">Chemical Papers · Published online 2 December 2026 · <a href="https://doi.org/10.1007/s11696-026-05975-z" target="_blank" rel="noopener noreferrer">DOI ↗</a></div>
+</article>
+
+
 
 <article class="publication">
 <div class="pub-top">
@@ -375,10 +387,7 @@ Journal of Polymer Research · 33 · Article 392 · <a href="https://doi.org/10.
 <span class="pub-topic">Materials Mechanics</span>
 </div>
 
-<h3>
-Deformation of Quenched and Tempered Low-Carbon Steel:
-Part I — Quasi-Static Behavior
-</h3>
+<h3><a href="https://doi.org/10.1007/s11661-026-08347-0" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;">Deformation of Quenched and Tempered Low-Carbon Steel: Part I — Quasi-Static Behavior</a></h3>
 
 <p>
 J. Wanni, C. Adkins, R. Rasmussen,
@@ -389,9 +398,7 @@ O. El Atwani, M. Knezevic,
 C. A. Bronkhorst, & D. J. Thoma
 </p>
 
-<div class="pub-journal">
-Metallurgical and Materials Transactions A
-</div>
+<div class="pub-journal">Metallurgical and Materials Transactions A · <a href="https://doi.org/10.1007/s11661-026-08347-0" target="_blank" rel="noopener noreferrer">DOI ↗</a></div>
 
 </article>
 
@@ -754,29 +761,7 @@ Rutgers, The State University of New Jersey
 
 <!-- 16 -->
 
-<article class="publication">
 
-<div class="pub-top">
-<span class="pub-year">2017</span>
-<span class="pub-topic">Conference presentation</span>
-</div>
-
-<h3>
-Morphological Control of Melting Gel Materials
-by Electrospray Deposition
-</h3>
-
-<p>
-L. Lei, J. Ryu, K. Marzoki,
-D. Sullivan,
-<strong>M. K. Kareem</strong>, et al.
-</p>
-
-<div class="pub-journal">
-MRS 2017 Fall Meeting &amp; Exhibit · Oral presentation
-</div>
-
-</article>
 
 </div>
 
@@ -1765,7 +1750,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){more.removeAttribut
 const input=document.getElementById('pub-search'), year=document.getElementById('pub-year-select'), pubs=[...document.querySelectorAll('.publication-list .publication')], result=document.getElementById('pub-results');
 const publicationYears=p=>[...new Set([p.querySelector('.pub-year').textContent.trim(),p.dataset.onlineYear].filter(Boolean))];
 [...new Set(pubs.flatMap(publicationYears))].sort().reverse().forEach(y=>{const op=document.createElement('option');op.value=y;op.textContent=y;year.append(op)});
-function filter(){const query=input.value.toLowerCase().trim();let count=0;pubs.forEach(p=>{const show=p.textContent.toLowerCase().replace(/\s+/g,' ').includes(query)&&(!year.value||publicationYears(p).includes(year.value));p.hidden=!show;if(show)count++});result.textContent=count?count+' of '+pubs.length+' listed works':'No matches — try another search or year.'}
+function filter(){const query=input.value.toLowerCase().trim();let count=0;pubs.forEach(p=>{const show=p.textContent.toLowerCase().replace(/\s+/g,' ').includes(query)&&(!year.value||publicationYears(p).includes(year.value));p.hidden=!show;if(show)count++});result.textContent=count?count+' of '+pubs.length+' listed publications':'No matches — try another search or year.'}
 input.addEventListener('input',filter);year.addEventListener('change',filter);
 })();
 </script>
