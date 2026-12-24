@@ -81,6 +81,9 @@ nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var
 .uhmwpe-figures a{display:block;height:auto;aspect-ratio:1.1;min-height:0;overflow:hidden}
 .uhmwpe-figures a img{display:block;width:100%;height:100%;object-fit:contain}
 @media(max-width:560px){.uhmwpe-figures a{aspect-ratio:1.4}}
+
+/* Computational software and research tools */
+#software{background:#f8fafb}#software .software-intro{max-width:800px;color:var(--muted);margin:0 0 30px}#software .portfolio-heading{margin:40px 0 18px}#software .portfolio-heading h3{font-size:25px;line-height:1.25}#software .software-grid-wide{grid-template-columns:repeat(2,minmax(0,1fr))}#software .software-grid-wide .project-image{height:250px}#software .project-card{min-width:0}#software .project-body p{margin-bottom:14px}#software .project-credit a{white-space:normal} @media(min-width:826px) and (max-width:1050px){.nav-links{gap:11px}}@media(max-width:560px){#software .software-grid-wide{grid-template-columns:1fr}#software .portfolio-heading h3{font-size:23px}#software .software-grid-wide .project-image{height:230px}}
 </style>
 </head>
 
@@ -98,6 +101,7 @@ NAVIGATION
 <ul class="nav-links" id="main-nav">
 <li><a href="#about">About</a></li>
 <li><a href="#research">Research</a></li>
+<li><a href="#software">Software &amp; Tools</a></li>
 <li><a href="#publications">Publications</a></li>
 <li><a href="#experience">Experience</a></li>
 <li><details class="nav-more"><summary>Credentials</summary><ul><li><a href="#education">Education</a></li><li><a href="#skills">Technical skills</a></li><li><a href="#awards">Awards &amp; fellowships</a></li><li><a href="#certifications">Certifications</a></li><li><a href="#conferences">Conferences</a></li><li><a href="#coursework">Coursework</a></li></ul></details></li>
@@ -318,6 +322,83 @@ RESEARCH
 </section>
 
 
+
+
+<!-- ======================================================
+SOFTWARE & TOOLS
+====================================================== -->
+
+<section id="software">
+<div class="container">
+<div class="section-label">Software &amp; Tools</div>
+<h2 class="section-title">Computational tools &amp; engineering innovation</h2>
+<p class="software-intro">Research workflows and computational methods developed or investigated across multiple length scales — from micro-CT images and constitutive models to atomistic simulations and predictive materials modeling.</p>
+<div class="portfolio-heading"><h3>Image-based modeling &amp; automation</h3></div>
+<div class="project-grid software-grid-wide"><article class="project-card">
+<figure><a class="project-image" href="research-assets/tool-microct-workflow.webp" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="research-assets/tool-microct-workflow.webp" alt="End-to-end image-to-finite-element workflow schematic"><span class="image-affordance" aria-hidden="true">↗</span></a></figure>
+<div class="project-body"><span class="project-status ongoing">Research workflow</span><h3>Automated Micro-CT to FEA</h3><p>Automated pipelines that transform micro-CT volumes into simulation-ready finite element models, integrating segmentation, image cleanup, mesh generation and property evaluation.</p>
+<div class="method-tags"><span>Python</span><span>Micro-CT</span><span>Image-based FEA</span></div>
+<div class="project-credit">Author-provided workflow illustration · Ongoing doctoral research</div></div>
+</article>
+<article class="project-card">
+<figure><a class="project-image" href="research-assets/tool-microstructure-reconstruction.webp" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="research-assets/tool-microstructure-reconstruction.webp" alt="Three-dimensional reconstructed porous microstructure with contrasting phases"><span class="image-affordance" aria-hidden="true">↗</span></a></figure>
+<div class="project-body"><span class="project-status ongoing">Research workflow</span><h3>3D Microstructure Reconstruction</h3><p>Reconstructing complex three-dimensional microstructures from volumetric imaging to capture real material morphology and support structure–property investigations.</p>
+<div class="method-tags"><span>3D imaging</span><span>Segmentation</span><span>Surface reconstruction</span></div>
+<div class="project-credit">Author-provided reconstructed microstructure · Ongoing doctoral research</div></div>
+</article>
+<article class="project-card">
+<figure><a class="project-image" href="research-assets/tool-rve-generation.webp" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="research-assets/tool-rve-generation.webp" alt="Workflow for extracting, selecting and validating representative volume elements"><span class="image-affordance" aria-hidden="true">↗</span></a></figure>
+<div class="project-body"><span class="project-status ongoing">Research workflow</span><h3>Automated RVE Generation</h3><p>Parametric and image-based representative volume element generation, with automated subvolume selection, geometry processing and porosity evaluation.</p>
+<div class="method-tags"><span>RVE</span><span>Porosity</span><span>Python</span></div>
+<div class="project-credit">Author-provided RVE generation workflow · Ongoing doctoral research</div></div>
+</article>
+<article class="project-card">
+<figure><a class="project-image" href="research-assets/tool-abaqus-mesh.webp" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="research-assets/tool-abaqus-mesh.webp" alt="Structured finite element mesh of a reference volume element"><span class="image-affordance" aria-hidden="true">↗</span></a></figure>
+<div class="project-body"><span class="project-status ongoing">Research workflow</span><h3>Abaqus Python Automation</h3><p>Python-driven Abaqus workflows for model setup, mesh preparation, material assignment, boundary conditions, sequential loading and batch job execution.</p>
+<div class="method-tags"><span>Abaqus scripting</span><span>Batch simulation</span><span>FE modeling</span></div>
+<div class="project-credit">Author-provided reference finite element model · Ongoing doctoral research</div></div>
+</article></div>
+<div class="portfolio-heading"><h3>Constitutive modeling &amp; simulation analysis</h3></div>
+<div class="project-grid"><article class="project-card">
+<figure><a class="project-image" href="research-assets/tool-umat-microstructure.webp" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="research-assets/tool-umat-microstructure.webp" alt="Measured microstructure model alongside a simplified reference finite element cube"><span class="image-affordance" aria-hidden="true">↗</span></a></figure>
+<div class="project-body"><span class="project-status ongoing">Research workflow</span><h3>UMAT &amp; Constitutive Modeling</h3><p>Crystal plasticity and constitutive modeling connecting crystallographic orientation, slip and hardening mechanisms to material response through user-material subroutines.</p>
+<div class="method-tags"><span>UMAT</span><span>Crystal plasticity</span><span>Dislocation mechanics</span></div>
+<div class="project-credit">Author-provided microstructure and reference-model illustration · Research work</div></div>
+</article>
+<article class="project-card">
+<figure><a class="project-image" href="research-assets/tool-pore-stress.webp" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="research-assets/tool-pore-stress.webp" alt="Local von Mises stress distribution around a reference pore"><span class="image-affordance" aria-hidden="true">↗</span></a></figure>
+<div class="project-body"><span class="project-status ongoing">Research workflow</span><h3>Fatigue &amp; Damage Analysis</h3><p>Investigating defect-sensitive stress and strain localization, cyclic loading, residual stresses and fatigue-related behavior in porous metallic materials.</p>
+<div class="method-tags"><span>Cyclic loading</span><span>Stress localization</span><span>LPBF 316L</span></div>
+<div class="project-credit">Preliminary reference-pore stress field · Ongoing research; not a validated fatigue-life prediction</div></div>
+</article>
+<article class="project-card">
+<figure><a class="project-image" href="research-assets/tool-field-postprocessing.webp" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="research-assets/tool-field-postprocessing.webp" alt="S33 directional stress field in a porous finite element model"><span class="image-affordance" aria-hidden="true">↗</span></a></figure>
+<div class="project-body"><span class="project-status ongoing">Research workflow</span><h3>Automated Simulation Post-Processing</h3><p>Automating extraction of stress, strain, plastic strain, volume-averaged fields and simulation histories from Abaqus output databases for controlled comparisons and visualization.</p>
+<div class="method-tags"><span>ODB extraction</span><span>Python</span><span>Field analysis</span></div>
+<div class="project-credit">Author-provided directional stress visualization · Ongoing doctoral research</div></div>
+</article></div>
+<div class="portfolio-heading"><h3>Atomistic &amp; data-driven materials modeling</h3></div>
+<div class="project-grid"><article class="project-card">
+<figure><a class="project-image" href="research-assets/tool-molecular-dynamics.webp" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="research-assets/tool-molecular-dynamics.webp" alt="Initial atomistic configuration for a capric acid–additive composite simulation"><span class="image-affordance" aria-hidden="true">↗</span></a></figure>
+<div class="project-body"><span class="project-status published">Published collaborative research</span><h3>Molecular Dynamics Simulations</h3><p>Published collaborative research using all-atom molecular dynamics to investigate nanocomposite structure, interactions and thermophysical behavior under varying initial pressures.</p>
+<div class="method-tags"><span>LAMMPS</span><span>Atomistic modeling</span><span>Thermophysical properties</span></div>
+<div class="project-credit">Singh et al., Chemical Engineering Journal Advances (2026), Fig. 1 · <a href="https://doi.org/10.1016/j.ceja.2026.101426" target="_blank" rel="noopener noreferrer">Source article ↗</a></div></div>
+</article>
+<article class="project-card">
+<figure><a class="project-image" href="research-assets/tool-dft-perovskites.webp" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="research-assets/tool-dft-perovskites.webp" alt="Ball-and-stick and polyhedral views of a halide double perovskite crystal"><span class="image-affordance" aria-hidden="true">↗</span></a></figure>
+<div class="project-body"><span class="project-status published">Published collaborative research</span><h3>Density Functional Theory (DFT)</h3><p>Published first-principles research on crystal structure and electronic, optical and thermoelectric properties of advanced functional materials, alongside atomistic studies of energy-storage materials.</p>
+<div class="method-tags"><span>First-principles</span><span>Electronic structure</span><span>Energy materials</span></div>
+<div class="project-credit">Ullah et al., Chemical Papers (2026), Fig. 1 · <a href="https://doi.org/10.1007/s11696-026-05975-z" target="_blank" rel="noopener noreferrer">Source article ↗</a> · <a href="https://doi.org/10.1016/j.est.2026.123828" target="_blank" rel="noopener noreferrer">Related first-principles &amp; MD study ↗</a></div></div>
+</article>
+<article class="project-card">
+<figure><a class="project-image" href="research-assets/tool-ann-architecture.webp" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="research-assets/tool-ann-architecture.webp" alt="Backpropagation neural network architecture for predicting nanofluid properties"><span class="image-affordance" aria-hidden="true">↗</span></a></figure>
+<div class="project-body"><span class="project-status published">Published collaborative research</span><h3>Machine Learning &amp; Predictive Modeling</h3><p>Published collaborative research applying artificial neural networks to predict nanofluid thermophysical properties as functions of temperature and nanoparticle concentration.</p>
+<div class="method-tags"><span>ANN</span><span>Predictive modeling</span><span>Materials informatics</span></div>
+<div class="project-credit">Ali et al., Scientific Reports (2026), Fig. 1 · <a href="https://doi.org/10.1038/s41598-026-54075-1" target="_blank" rel="noopener noreferrer">Source article ↗</a></div></div>
+</article></div>
+<p class="figure-note">Figures from published collaborations are attributed to their source articles. Author-provided illustrations from ongoing research are shown for portfolio purposes; unpublished manuscripts, input files and source code are not included.</p>
+</div>
+</section>
 
 
 <!-- ======================================================
