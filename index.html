@@ -77,6 +77,10 @@ nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var
 .lpbf-figures strong{font-size:13px}
 @media(max-width:825px){.lpbf-figures{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.lpbf-figures{grid-template-columns:1fr}.lpbf-figures a{aspect-ratio:1.4}}
+
+.uhmwpe-figures a{display:block;height:auto;aspect-ratio:1.1;min-height:0;overflow:hidden}
+.uhmwpe-figures a img{display:block;width:100%;height:100%;object-fit:contain}
+@media(max-width:560px){.uhmwpe-figures a{aspect-ratio:1.4}}
 </style>
 </head>
 
@@ -290,6 +294,21 @@ RESEARCH
 <figure><a href="research-assets/lpbf-stress-field.webp" target="_blank" rel="noopener noreferrer" aria-label="View figure: Local stress distribution"><img loading="lazy" decoding="async" src="research-assets/lpbf-stress-field.webp" alt="Finite element von Mises stress contour of a porous cubic volume with its color scale"><span class="image-affordance" aria-hidden="true">↗</span></a><figcaption><strong>Local stress distribution</strong>Illustrative von Mises stress contour in a porous RVE during compression.</figcaption></figure>
 </div>
 <p class="nano-footnote">Selected figures from M. K. Kareem’s ongoing doctoral research at the University of New Hampshire. Unpublished work in progress; visuals illustrate the research methodology and preliminary simulations, not final validated results.</p>
+</section>
+<section class="nano-section lpbf-section uhmwpe-section" id="uhmwpe" aria-labelledby="uhmwpe-title">
+<header>
+<span class="project-status ongoing">Ongoing doctoral research · UNH</span>
+<h3 id="uhmwpe-title">From micro-CT to predictive mechanics: porous UHMWPE biomaterials</h3>
+<p>Developing an automated Python-based framework that transforms micro-computed tomography (μCT) scans of porous ultra-high-molecular-weight polyethylene (UHMWPE) into simulation-ready representative volume elements. The workflow integrates image segmentation, porosity quantification, 3D reconstruction, tetrahedral meshing, Abaqus model generation and computational homogenization to investigate how pore architecture and connectivity influence effective elastic stiffness and anisotropy, with relevance to porous biomedical materials.</p>
+<div class="method-tags"><span>Porous polymers &amp; biomaterials</span><span>Python automation</span><span>μCT → FEA</span><span>Computational homogenization</span><span>Effective elastic properties</span></div>
+</header>
+<div class="nano-figures lpbf-figures uhmwpe-figures">
+<figure><a href="research-assets/uhmwpe-rve-extraction.webp" target="_blank" rel="noopener noreferrer" aria-label="View figure: Micro-CT to representative volumes"><img loading="lazy" decoding="async" src="research-assets/uhmwpe-rve-extraction.webp" alt="Three-dimensional porous UHMWPE scan with four representative volume elements extracted from different locations"><span class="image-affordance" aria-hidden="true">↗</span></a><figcaption><strong>Micro-CT to representative volumes</strong>Extraction of representative volume elements from different regions of a reconstructed UHMWPE specimen.</figcaption></figure>
+<figure><a href="research-assets/uhmwpe-image-based-mesh.webp" target="_blank" rel="noopener noreferrer" aria-label="View figure: Image-based finite element model"><img loading="lazy" decoding="async" src="research-assets/uhmwpe-image-based-mesh.webp" alt="Green meshed porous UHMWPE representative volume element with irregular open voids"><span class="image-affordance" aria-hidden="true">↗</span></a><figcaption><strong>Image-based finite element model</strong>A reconstructed porous RVE preserving the irregular three-dimensional architecture of the polymer.</figcaption></figure>
+<figure><a href="research-assets/uhmwpe-high-porosity-rve.webp" target="_blank" rel="noopener noreferrer" aria-label="View figure: Highly porous architecture"><img loading="lazy" decoding="async" src="research-assets/uhmwpe-high-porosity-rve.webp" alt="Three-dimensional highly porous UHMWPE model with complex interconnected solid ligaments"><span class="image-affordance" aria-hidden="true">↗</span></a><figcaption><strong>Highly porous architecture</strong>A finite element representation of an interconnected porous UHMWPE microstructure.</figcaption></figure>
+<figure><a href="research-assets/uhmwpe-fea-contour.webp" target="_blank" rel="noopener noreferrer" aria-label="View figure: Micromechanical simulation"><img loading="lazy" decoding="async" src="research-assets/uhmwpe-fea-contour.webp" alt="Colored finite element contour of a porous UHMWPE representative volume element under prescribed loading"><span class="image-affordance" aria-hidden="true">↗</span></a><figcaption><strong>Micromechanical simulation</strong>Illustrative finite element field during a prescribed-strain loading case.</figcaption></figure>
+</div>
+<p class="nano-footnote">Selected figures from M. K. Kareem’s ongoing doctoral research at the University of New Hampshire. Unpublished work in progress; visuals illustrate the methodology and preliminary simulations. Manuscript and final quantitative results are not included.</p>
 </section>
 <div class="portfolio-heading"><h3>Selected research visuals</h3><p>Click a figure to view it in full.</p></div>
 <div class="project-grid">
